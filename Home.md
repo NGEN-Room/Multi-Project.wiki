@@ -4,7 +4,7 @@ for UX developmet related
 <a href="https://github.com/NGEN-Room/Multi-Project/wiki/UX-Development-1">Click here </a>
 
 for Software development 
-<a href="https://github.com/NGEN-Room/Multi-Project/wiki/UX-Development">Click here </a>
+<a href="https://github.com/NGEN-Room/Multi-Project/wiki/SoftwareDev">Click here </a>
 
 Thank you
 
